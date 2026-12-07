@@ -1,0 +1,7 @@
+drwxr-xr-x   - hadoop supergroup          0 2026-11-29 09:46 /university_assignments/CSE
+-rw-r--r--   1 hadoop supergroup         53 2026-11-29 09:46 /university_assignments/CSE/cse_assignment.txt
+drwxr-xr-x   - hadoop supergroup          0 2026-11-29 09:45 /university_assignments/CSEhdfs
+drwxr-xr-x   - hadoop supergroup          0 2026-11-29 09:48 /university_assignments/ECE
+drwxr-xr-x   - hadoop supergroup          0 2026-11-29 09:45 /university_assignments/ECEhdfs
+drwxr-xr-x   - hadoop supergroup          0 2026-11-29 09:45 /university_assignments/ME
+drwxr-xr-x   - hadoop supergroup          0 2026-11-29 09:45 /university_assignments/MEhdfs

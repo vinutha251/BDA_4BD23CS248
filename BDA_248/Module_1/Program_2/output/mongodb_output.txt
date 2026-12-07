@@ -1,0 +1,6 @@
+MongoDB new records: 0 updated: 0
+{'student_id': 1, 'department': 'CSE', 'marks': 89.0, 'name': 'Ananya', 'year': 3}
+{'student_id': 2, 'department': 'ECE', 'marks': 76.0, 'name': 'Arjun', 'year': 3}
+{'student_id': 3, 'department': 'ISE', 'marks': 94.0, 'name': 'Diya', 'year': 2}
+{'student_id': 4, 'department': 'ME', 'marks': 68.0, 'name': 'Rohan', 'year': 4}
+{'student_id': 5, 'department': 'CSE', 'marks': 85.0, 'name': 'Kavya', 'year': 4}

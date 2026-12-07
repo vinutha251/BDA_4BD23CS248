@@ -1,0 +1,1 @@
+Start MongoDB, then run from code/: mongosh < student_performance.js\n

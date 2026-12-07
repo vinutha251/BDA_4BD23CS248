@@ -1,0 +1,36 @@
+test> switched to db college_performance
+college_performance> true
+college_performance> | | | | {
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b0db20f275f6e03bbc077f7'),
+    '1': ObjectId('6b0db20f275f6e03bbc077f8'),
+    '2': ObjectId('6b0db20f275f6e03bbc077f9'),
+    '3': ObjectId('6b0db20f275f6e03bbc077fa'),
+    '4': ObjectId('6b0db20f275f6e03bbc077fb')
+  }
+}
+college_performance> STUDENTS WITH MARKS ABOVE 80, DESCENDING:
+
+college_performance> [
+  {
+    _id: ObjectId('6b0db20f275f6e03bbc077f9'),
+    roll_no: 3,
+    name: 'Diya',
+    marks: 94
+  },
+  {
+    _id: ObjectId('6b0db20f275f6e03bbc077f7'),
+    roll_no: 1,
+    name: 'Ananya',
+    marks: 89
+  },
+  {
+    _id: ObjectId('6b0db20f275f6e03bbc077fb'),
+    roll_no: 5,
+    name: 'Kavya',
+    marks: 85
+  }
+]
+
+college_performance> 

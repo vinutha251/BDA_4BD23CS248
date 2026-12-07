@@ -1,0 +1,6 @@
+MySQL records inserted/updated: 0
+(1, 'Ananya', 'CSE', 3, Decimal('89.00'))
+(2, 'Arjun', 'ECE', 3, Decimal('76.00'))
+(3, 'Diya', 'ISE', 2, Decimal('94.00'))
+(4, 'Rohan', 'ME', 4, Decimal('68.00'))
+(5, 'Kavya', 'CSE', 4, Decimal('85.00'))

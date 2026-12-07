@@ -1,0 +1,1 @@
+Install PySpark if absent: python3 -m pip install pyspark\nRun from code/: spark-submit page_popularity.py\n

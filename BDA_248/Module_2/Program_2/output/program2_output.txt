@@ -1,0 +1,7 @@
+#bigdata	1
+#cricket	2
+#food	1
+#happy	1
+#review	1
+#sports	2
+#technology	2

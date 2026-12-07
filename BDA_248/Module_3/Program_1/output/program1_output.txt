@@ -1,0 +1,79 @@
+test> switched to db college_library
+college_library> true
+college_library> | | | | {
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b0db20275cda2699766915a'),
+    '1': ObjectId('6b0db20275cda2699766915b'),
+    '2': ObjectId('6b0db20275cda2699766915c')
+  }
+}
+college_library> ALL BOOKS
+[
+  {
+    _id: ObjectId('6b0db20275cda2699766915a'),
+    book_id: 1,
+    title: 'Wings of Fire',
+    author: 'A. P. J. Abdul Kalam',
+    year: 1999,
+    category: 'Biography'
+  },
+  {
+    _id: ObjectId('6b0db20275cda2699766915b'),
+    book_id: 2,
+    title: 'The Alchemist',
+    author: 'Paulo Coelho',
+    year: 1988,
+    category: 'Fiction'
+  },
+  {
+    _id: ObjectId('6b0db20275cda2699766915c'),
+    book_id: 3,
+    title: 'Clean Code',
+    author: 'Robert C. Martin',
+    year: 2008,
+    category: 'Technology'
+  }
+]
+
+college_library> {
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+college_library> UPDATED AUTHOR
+[
+  {
+    _id: ObjectId('6b0db20275cda2699766915b'),
+    book_id: 2,
+    title: 'The Alchemist',
+    author: 'Paulo Coelho (updated)',
+    year: 1988,
+    category: 'Fiction'
+  }
+]
+
+college_library> { acknowledged: true, deletedCount: 1 }
+college_library> AFTER DELETION
+[
+  {
+    _id: ObjectId('6b0db20275cda2699766915a'),
+    book_id: 1,
+    title: 'Wings of Fire',
+    author: 'A. P. J. Abdul Kalam',
+    year: 1999,
+    category: 'Biography'
+  },
+  {
+    _id: ObjectId('6b0db20275cda2699766915b'),
+    book_id: 2,
+    title: 'The Alchemist',
+    author: 'Paulo Coelho (updated)',
+    year: 1988,
+    category: 'Fiction'
+  }
+]
+
+college_library> 
