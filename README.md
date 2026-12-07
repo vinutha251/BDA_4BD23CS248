@@ -1,4 +1,6 @@
 # Big Data Analytics (BDA) Assignment
+Name:Vinutha T
+USN:4BD23CS248
 
 ## Description
 This repository contains Big Data Analytics laboratory programs covering Python, Hadoop, HDFS, MapReduce, MongoDB, MySQL, Hive, Pig and PySpark.
